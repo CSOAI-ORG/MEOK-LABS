@@ -23,7 +23,7 @@ This MCP returns the live status per provision so you don't get surprised.
 | Article 4 AI literacy | 2 Feb 2025 | **UNCHANGED — LIVE** |
 | GPAI obligations (Art 51-55) | 2 Aug 2025 | **UNCHANGED — LIVE** |
 | Penalty regime (Art 99) | 2 Aug 2025 | **UNCHANGED — LIVE** |
-| **Watermarking (Art 50)** | 2 Aug 2026 | **2 Nov 2026 ← new nearest cliff** |
+| **Watermarking (Art 50)** | 2 Aug 2026 | **Applied 2 Aug 2026; marking grace to 2 Dec 2026** |
 | High-risk Annex III (Art 6-49) | 2 Aug 2026 | **2 Dec 2027** (delayed 16 mo) |
 | High-risk Annex I (products) | 2 Aug 2027 | **2 Aug 2028** (delayed 12 mo) |
 | Article 71 EU database | 2 Aug 2026 | **2 Dec 2027** |
@@ -58,8 +58,6 @@ pip install meok-omnibus-tracker-mcp
 ## Tiers
 
 - **Free** — unlimited (this is the lead-magnet MCP)
-- **Pro £199/mo** — signed status attestations + Slack webhook on every official update — [subscribe](https://buy.stripe.com/14A4gB3K4eUWgYR56o8k836)
-- **Enterprise £1,499/mo** — multi-tenant + custom monitoring + SIEM push — [subscribe](https://buy.stripe.com/4gM9AV80kaEG0ZT42k8k837)
 
 ## Sources
 
@@ -84,5 +82,5 @@ MIT — MEOK AI Labs, 2026.
 - **PyPI**: `pip install meok-omnibus-tracker-mcp` (this package)
 - **Apify Store** (Pay-Per-Event): https://apify.com/knowing_yucca/meok-omnibus-tracker
 - **GitHub** (source): https://github.com/CSOAI-ORG/MEOK-LABS/tree/main/mcps/meok-omnibus-tracker-mcp
-- **Sponsor**: https://github.com/sponsors/CSOAI-ORG · [Pro £79/mo →](https://buy.stripe.com/eVq9AV4O87sudMF42k8k839)
+- **Sponsor**: https://github.com/sponsors/CSOAI-ORG
 
