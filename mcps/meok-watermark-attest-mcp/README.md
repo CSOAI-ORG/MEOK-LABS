@@ -1,8 +1,8 @@
 # meok-watermark-attest-mcp
 
-**EU AI Act Article 50 watermarking + transparency MCP. Built for the 2 November 2026 cliff.**
+**EU AI Act Article 50 watermarking + transparency MCP. Article 50 applied 2 August 2026; marking grace to 2 December 2026 (EUR-Lex).**
 
-The Digital Omnibus (Parliament vote 569-45 on 23 March 2026) delayed high-risk obligations to Dec 2027 / Aug 2028 — but **Article 50 only slid by 3 months, to 2 Nov 2026**. That's the next EU AI Act deadline every chatbot operator + GPAI provider + deepfake user must hit.
+Per EUR-Lex: Article 50 applied 2 August 2026, with a marking grace period to 2 December 2026; Annex III high-risk obligations apply from 2 December 2027.
 
 By [MEOK AI Labs](https://meok.ai).
 
@@ -31,11 +31,8 @@ pip install meok-watermark-attest-mcp
 ## Tiers
 
 - **Free** — 10 audits/day, full classifier + disclosure templates
-- **Pro £199/mo** — unlimited + signed attestations + monthly regression checks — [subscribe](https://buy.stripe.com/14A4gB3K4eUWgYR56o8k836)
-- **Enterprise £1,499/mo** — content-pipeline integration + custom templates per language/jurisdiction
 - **£499 one-off Article 50 Readiness Pack** — bespoke audit + signed attestation
 
-Use code **`MEOKEAT`** for 25% off the first 3 months.
 
 ## Sources
 
@@ -60,5 +57,5 @@ MIT — MEOK AI Labs, 2026.
 - **PyPI**: `pip install meok-watermark-attest-mcp`
 - **Apify Store** (Pay-Per-Event): https://apify.com/knowing_yucca/meok-watermark-attest
 - **GitHub** (source): https://github.com/CSOAI-ORG/MEOK-LABS/tree/main/mcps/meok-watermark-attest-mcp
-- **Sponsor**: https://github.com/sponsors/CSOAI-ORG · [Pro £79/mo →](https://buy.stripe.com/eVq9AV4O87sudMF42k8k839)
+- **Sponsor**: https://github.com/sponsors/CSOAI-ORG
 
