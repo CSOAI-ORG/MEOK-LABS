@@ -38,9 +38,6 @@ Coverage maps to: OWASP LLM Top 10, GenAI Red Team v1, the April 2026 Anthropic 
 | Tier | Price | What you get |
 |---|---|---|
 | Free | £0 | 5 scans / day, no signed reports |
-| Starter | [£29/mo](https://buy.stripe.com/4gM6oJ1BW4gi6kd6as8k838) | Unlimited scans + signed reports |
-| Pro | [£79/mo](https://buy.stripe.com/eVq9AV4O87sudMF42k8k839) | + scheduled rescans + 48h support |
-| Enterprise | [£1,499/mo](https://buy.stripe.com/4gM9AV80kaEG0ZT42k8k837) | + custom rule packs + 4h SLA |
 
 Every signed cert lives at `https://meok-attestation-api.vercel.app/verify/<cert_id>` — auditors and procurement teams confirm without an account.
 
@@ -59,5 +56,5 @@ Solo founder. London. 234 MCP packages on PyPI. Live signing infrastructure at `
 - **PyPI**: `pip install meok-mcp-injection-scan-mcp` (this package)
 - **Apify Store** (Pay-Per-Event): https://apify.com/knowing_yucca/meok-mcp-injection-scan
 - **GitHub** (source): https://github.com/CSOAI-ORG/MEOK-LABS/tree/main/mcps/meok-mcp-injection-scan-mcp
-- **Sponsor**: https://github.com/sponsors/CSOAI-ORG · [Pro £79/mo →](https://buy.stripe.com/eVq9AV4O87sudMF42k8k839)
+- **Sponsor**: https://github.com/sponsors/CSOAI-ORG
 

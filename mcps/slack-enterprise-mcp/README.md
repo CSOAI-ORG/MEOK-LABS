@@ -48,8 +48,6 @@ python server.py
 
 | Plan | Price | Requests |
 |------|-------|----------|
-| Free | $0/mo | 100 calls/day |
-| Pro | $12/mo | 10,000 calls/day + priority |
 | Enterprise | Contact us | Custom + SLA + on-prem audit |
 
 [Get on MCPize](https://mcpize.com/mcp/slack-enterprise)
@@ -67,6 +65,6 @@ This is one of 255+ MCP servers by MEOK AI Labs. Browse all at [meok.ai](https:/
 
 - **PyPI**: `pip install slack-enterprise-mcp`
 - **GitHub** (source): https://github.com/CSOAI-ORG/MEOK-LABS/tree/main/mcps/slack-enterprise-mcp
-- **Sponsor**: https://github.com/sponsors/CSOAI-ORG · [Pro £79/mo →](https://buy.stripe.com/eVq9AV4O87sudMF42k8k839)
+- **Sponsor**: https://github.com/sponsors/CSOAI-ORG
 - **Verifier**: `pip install meok-attestation-verify` then `meok-verify <cert_url>`
 
