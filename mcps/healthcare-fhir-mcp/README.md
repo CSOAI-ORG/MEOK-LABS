@@ -48,11 +48,9 @@ python server.py
 
 | Plan | Price | Requests |
 |------|-------|----------|
-| Free | $0/mo | 100 requests/day |
-| Pro | $15/mo | 10,000 requests/day |
 | Enterprise | Contact us | Custom + HL7v2 bridge + SLA |
 
-[Get on MCPize](https://mcpize.com/mcp/healthcare-fhir) | [Stripe](https://buy.stripe.com/4gM4gB2G05kmeQJ42k8k802)
+[Get on MCPize](https://mcpize.com/mcp/healthcare-fhir)
 
 ## Part of MEOK AI Labs
 
@@ -61,11 +59,6 @@ This is one of 255+ MCP servers by MEOK AI Labs. Browse all at [meok.ai](https:/
 ---
 
 ## 🏢 Enterprise & Pro Licensing
-
-| Plan | Price | Link |
-|------|-------|------|
-| **Healthcare FHIR MCP** | £15/mo | [Subscribe](https://buy.stripe.com/4gM4gB2G05kmeQJ42k8k802) |
-| **Full Suite** (9 MCPs) | £999/mo | [Subscribe](https://buy.stripe.com/6oU14p0xS4giaAtbuM8k82q) |
 
 > Built by [MEOK AI Labs](https://meok.ai) — sovereign AI infrastructure.
 
@@ -78,6 +71,6 @@ This is one of 255+ MCP servers by MEOK AI Labs. Browse all at [meok.ai](https:/
 
 - **PyPI**: `pip install healthcare-fhir-mcp`
 - **GitHub** (source): https://github.com/CSOAI-ORG/MEOK-LABS/tree/main/mcps/healthcare-fhir-mcp
-- **Sponsor**: https://github.com/sponsors/CSOAI-ORG · [Pro £79/mo →](https://buy.stripe.com/eVq9AV4O87sudMF42k8k839)
+- **Sponsor**: https://github.com/sponsors/CSOAI-ORG
 - **Verifier**: `pip install meok-attestation-verify` then `meok-verify <cert_url>`
 

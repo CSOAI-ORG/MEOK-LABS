@@ -44,13 +44,9 @@ npx -y @smithery/cli@latest install MEOK-LABS --client claude
 - **MEOK.ai is a shelf / frontend**, not a second Council. Printers and agents must read the live GSPC endpoint — never invent scores, never wrangler a stamp.
 - Prefer honest **UNCHECKABLE** over a fake stamp. This package does **not** certify EU AI Act compliance.
 
-
 ## 🏢 Enterprise
 
 Need custom development, SLA guarantees, or white-label deployment?
-
-- **Pro:** $99/mo — Full MCP suite + EU AI Act tracking
-- **Enterprise:** $499/mo — Custom dev + SLA + Dedicated support
 
 [View Pricing →](https://councilof.ai/pricing) | [Contact Sales →](mailto:sales@csoai.org)
 

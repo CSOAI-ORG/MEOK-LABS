@@ -62,11 +62,9 @@ what_is_care_membrane()
 
 | Plan | Price | Requests |
 |------|-------|----------|
-| Free | $0/mo | 50 requests/day |
-| Pro | $9/mo | Unlimited + priority |
 | Enterprise | Contact us | Custom + SLA + on-prem |
 
-[Get on MCPize](https://mcpize.com/mcp/care-membrane) | [Stripe](https://buy.stripe.com/aFadRb5Sc7sucIBaqI8k803)
+[Get on MCPize](https://mcpize.com/mcp/care-membrane)
 
 ## Part of MEOK AI Labs
 
@@ -75,12 +73,6 @@ This is one of 255+ MCP servers by MEOK AI Labs. Browse all at [meok.ai](https:/
 ---
 
 ## 🏢 Enterprise & Pro Licensing
-
-| Plan | Price | Link |
-|------|-------|------|
-| **Care Membrane Safety MCP** | £9/mo | [Subscribe](https://buy.stripe.com/aFadRb5Sc7sucIBaqI8k803) |
-| **Compliance Trinity** | £79/mo | [Subscribe](https://buy.stripe.com/eVq5kF2G0aEG3812Yg8k82i) |
-| **Full Suite** (9 MCPs) | £999/mo | [Subscribe](https://buy.stripe.com/6oU14p0xS4giaAtbuM8k82q) |
 
 > Built on care ethics by [CSOAI](https://csoai.org) — the Council for Safety of AI.
 
@@ -111,8 +103,6 @@ This is one of 255+ MCP servers by MEOK AI Labs. Browse all at [meok.ai](https:/
 
 Every Pro-tier audit emits a **HMAC-SHA256 signed attestation** with a public verify URL — auditors + boards + procurement teams validate it without MEOK backend access.
 
-Get one: [Pro £199/mo](https://buy.stripe.com/14A4gB3K4eUWgYR56o8k836) · [Enterprise £1,499/mo](https://buy.stripe.com/4gM9AV80kaEG0ZT42k8k837) · [48h assessment £5,000](https://buy.stripe.com/4gM7sN2G0bIKeQJfL28k833)
-
 Verify: `pip install meok-attestation-verify`
 
 ---
@@ -121,6 +111,6 @@ Verify: `pip install meok-attestation-verify`
 
 - **PyPI**: `pip install care-membrane-mcp`
 - **GitHub** (source): https://github.com/CSOAI-ORG/MEOK-LABS/tree/main/mcps/care-membrane-mcp
-- **Sponsor**: https://github.com/sponsors/CSOAI-ORG · [Pro £79/mo →](https://buy.stripe.com/eVq9AV4O87sudMF42k8k839)
+- **Sponsor**: https://github.com/sponsors/CSOAI-ORG
 - **Verifier**: `pip install meok-attestation-verify` then `meok-verify <cert_url>`
 

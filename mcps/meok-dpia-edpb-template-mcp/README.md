@@ -35,9 +35,6 @@ EDPB published the **first harmonised DPIA template on 14 April 2026**, with an 
 | Tier | Price | What you get |
 |---|---|---|
 | Free | £0 | 1 DPIA / day, no signed pack |
-| One-off | [£29](https://buy.stripe.com/4gM6oJ1BW4gi6kd6as8k838) | Single signed DPIA pack (auditor evidence) |
-| Pro | [£79/mo](https://buy.stripe.com/eVq9AV4O87sudMF42k8k839) | Unlimited DPIAs + template updates as EDPB consultation evolves |
-| Enterprise | [£1,499/mo](https://buy.stripe.com/4gM9AV80kaEG0ZT42k8k837) | + custom rule packs + 4h SLA + white-label PDF |
 
 Every signed cert lives at `https://meok-attestation-api.vercel.app/verify/<cert_id>`.
 
@@ -60,5 +57,5 @@ Solo founder. London. 234 MCP packages on PyPI. Live signing infrastructure at `
 - **PyPI**: `pip install meok-dpia-edpb-template-mcp`
 - **Apify Store** (Pay-Per-Event): https://apify.com/knowing_yucca/meok-dpia-edpb
 - **GitHub** (source): https://github.com/CSOAI-ORG/MEOK-LABS/tree/main/mcps/meok-dpia-edpb-template-mcp
-- **Sponsor**: https://github.com/sponsors/CSOAI-ORG · [Pro £79/mo →](https://buy.stripe.com/eVq9AV4O87sudMF42k8k839)
+- **Sponsor**: https://github.com/sponsors/CSOAI-ORG
 
